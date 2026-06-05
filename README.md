@@ -72,6 +72,12 @@ http://localhost:3000
 | PUT    | /tasks/:id | Update Task   |
 | DELETE | /tasks/:id | Delete Task   |
 
+Assumptions:
+1. Each task belongs to one user.
+2. Email is unique.
+3. User must exist before task creation.
+4. Environment variables are stored in .env.
+
 ## Author
 
 Digvijaysinh Vaghela
